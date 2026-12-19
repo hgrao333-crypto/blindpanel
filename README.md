@@ -15,7 +15,7 @@ language models, built from what went wrong when we did it by hand:
 ## Install
 
 ```bash
-pip install git+https://github.com/<owner>/blindpanel
+pip install git+https://github.com/hgrao333-crypto/blindpanel
 ```
 
 Python 3.10+, standard library only.
