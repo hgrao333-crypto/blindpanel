@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blindpanel"
+version = "0.1.0"
+description = "Blind reader panels and two-order head-to-head judging for scoring short creative writing with language models, with free-first routing and a hard spend cap."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["blindpanel*"]
